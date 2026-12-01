@@ -23,5 +23,10 @@ class RectangleTestCase(unittest.TestCase):
         res = perimeter(0, 0)
         self.assertEqual(res, 0)
 
+    def test_area_positive(self):
+        res = area(5, 5.555)
+        self.assertEqual(res, 27.775)
+
+
 if __name__ == '__main__':
     unittest.main()
