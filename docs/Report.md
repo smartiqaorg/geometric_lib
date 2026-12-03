@@ -231,7 +231,7 @@
 Группа М3117.
 
 ## Ссылки на тесты
-- [test_circle.py](X:\Programming\Projects\lab2\tests\test_circle.py)
-- [test_rectangle.py](X:\Programming\Projects\lab2\tests\test_rectangle.py)
-- [test_square.py](X:\Programming\Projects\lab2\tests\test_square.py)
-- [test_triangle.py](X:\Programming\Projects\lab2\tests\test_triangle.py)
+- [test_circle.py](/tests/test_circle.py)
+- [test_rectangle.py](/tests/test_rectangle.py)
+- [test_square.py](/tests/test_square.py)
+- [test_triangle.py](/tests/test_triangle.py)
