@@ -6,6 +6,8 @@ import triangle
 
 class TestGeometricLib(unittest.TestCase):
 
+    # --- Standard Tests (Valid Data) ---
+
     def test_circle_area(self):
         self.assertAlmostEqual(circle.area(5), 78.54, places=2)
 
@@ -29,6 +31,26 @@ class TestGeometricLib(unittest.TestCase):
 
     def test_triangle_perimeter(self):
         self.assertEqual(triangle.perimeter(3, 4, 5), 12)
+
+
+    # --- Invalid Data Tests (Negative Values) ---
+
+    def test_circle_invalid_data(self):
+        with self.assertRaises(ValueError):
+            circle.area(-5)
+
+    def test_rectangle_invalid_data(self):
+        with self.assertRaises(ValueError):
+            rectangle.area(-10, 5)
+
+    def test_square_invalid_data(self):
+        with self.assertRaises(ValueError):
+            square.area(-4)
+
+    def test_triangle_invalid_data(self):
+        with self.assertRaises(ValueError):
+            triangle.area(-4, 3)
+
 
 if __name__ == '__main__':
     unittest.main()
