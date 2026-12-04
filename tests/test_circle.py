@@ -13,7 +13,7 @@ class CircleTestCase(unittest.TestCase):
             Возвращаемое значение:
                 π·5² ≈ 78.5398
         '''
-        self.assertAlmostEqual(area(5), math.pi * 25, places=4)
+        self.assertAlmostEqual(area(5), 78.5398, places=4)
 
     def test_circle_area_1(self):
         '''
@@ -23,7 +23,7 @@ class CircleTestCase(unittest.TestCase):
             Возвращаемое значение:
                 π ≈ 3.1416
         '''
-        self.assertAlmostEqual(area(1), math.pi, places=4)
+        self.assertAlmostEqual(area(1), 3.1416, places=4)
 
     def test_circle_area_0(self):
         '''
@@ -46,7 +46,7 @@ class CircleTestCase(unittest.TestCase):
             Возвращаемое значение:
                 2π·5 ≈ 31.4159
         '''
-        self.assertAlmostEqual(perimeter(5), 2 * math.pi * 5, places=4)
+        self.assertAlmostEqual(perimeter(5), 31.4159, places=4)
 
     def test_circle_perimeter_1(self):
         '''
@@ -56,7 +56,7 @@ class CircleTestCase(unittest.TestCase):
             Возвращаемое значение:
                 2π ≈ 6.2832
         '''
-        self.assertAlmostEqual(perimeter(1), 2 * math.pi, places=4)
+        self.assertAlmostEqual(perimeter(1), 6.2832, places=4)
 
     def test_circle_perimeter_0(self):
         '''
