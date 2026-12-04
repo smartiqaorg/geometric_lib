@@ -70,5 +70,30 @@ class CircleTestCase(unittest.TestCase):
         '''
         self.assertEqual(perimeter(0), 0)
 
+    # Исключения
+    def test_circle_area_wrong_type(self):
+        '''
+            Некорректный ввод (радиус передан строкой).
+
+            Параметры: 
+                abc
+            Возвращаемое значение:
+                TypeError
+        '''
+        with self.assertRaises(TypeError):
+            area("abc")
+
+def test_circle_area_negative_value_1(self):
+        '''
+            Некорректный ввод (радиус отрицательный).
+
+            Параметры:
+                -1
+            Возвращаемое значение:
+                Error
+        '''
+        with self.assertRaises(ValueError):
+            area(-1)
+
 if __name__ == "__main__":
     unittest.main()
