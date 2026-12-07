@@ -8,3 +8,4 @@
 - Circle: P = 2πR
 - Rectangle: P = 2a + 2b
 - Square: P = 4a
+Updated by Aydar Zainullin for L-06 lab.
