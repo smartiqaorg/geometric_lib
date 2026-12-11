@@ -1,7 +1,10 @@
 import unittest
 import math
 
-from geometric_lib import circle, rectangle, square, triangle
+import circle
+import rectangle
+import square
+import triangle
 
 class TestCircle(unittest.TestCase):
     def test_area(self):
