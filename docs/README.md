@@ -11,3 +11,7 @@
 
 ## Git practice
 The library contains modules for circle and square calculations.
+
+### Quick example
+
+In Python, import `circle` and `square`. Call `circle.area(2)` for a circle with radius 2, or `square.area(3)` for a square with side length 3.
