@@ -7,4 +7,4 @@
 ## Perimeter
 - Circle: P = 2πR
 - Rectangle: P = 2a + 2b
-- Square: P = 4a
+- Square: P = 4a# Лабораторная работа №6 выполнена студентом Акимова А.Ю., группа ПрИ-32
