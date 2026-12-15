@@ -8,10 +8,10 @@ class RectangleTestCase(unittest.TestCase):
         self.assertEqual(area(4, 5), 10)
 
     def test_area_square(self):
-        self.assertEqual(area(3, 3), 10)
+        self.assertEqual(area(3, 3), 9)
 
     def test_perimeter(self):
-        self.assertEqual(perimeter(4, 5), 18)
+        self.assertEqual(perimeter(4, 5), 18 )
 
     def test_perimeter_square(self):
         self.assertEqual(perimeter(3, 3), 12)
