@@ -20,5 +20,4 @@ jobs:
           python-version: "3.12"
 
       - name: Run unit tests
-	working-directory: tests
-        run: python -m unittest discover -v
+        run: python -m unittest discover -s tests -v
