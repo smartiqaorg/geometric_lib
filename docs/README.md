@@ -19,3 +19,4 @@
 - Square: `P = 4a`
 - Triangle: `P = a + b + c`
 
+# Some change for Lesson 6 practice
